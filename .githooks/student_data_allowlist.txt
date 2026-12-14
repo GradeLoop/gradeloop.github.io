@@ -1,0 +1,12 @@
+# Allowlist for the student-data guard (machine pre-commit hook), gradeloop.github.io repository.
+#
+# Every entry is an exception to rule S6 (no student data in any repository),
+# so every entry carries a reason after '#', and every change to this file is
+# a reviewed commit.
+#
+#   path  <rules> <glob>           # reason
+#
+# Reviewed 13 December 2026 (André Knoesen, with Claude).
+
+# --- Paths -----------------------------------------------------------------
+path G6 posters/GradeLoop_*.jpg   # opening frames of the eight GradeLoop videos (title slides, demo data only); no student data
