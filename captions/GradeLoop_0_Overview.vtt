@@ -1,0 +1,289 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:01.085
+GradeLoop.
+
+00:00:01.085 --> 00:00:06.767
+Open-source software for grading exams on
+paper, from the University of California,
+
+00:00:06.767 --> 00:00:12.243
+developed at UC Davis, in the Department
+of Electrical and Computer Engineering.
+
+00:00:12.243 --> 00:00:17.104
+It is released under the MIT License,
+so anyone may use it, at no cost.
+
+00:00:18.304 --> 00:00:20.193
+This is a handwritten answer.
+
+00:00:20.193 --> 00:00:25.469
+The AI has read it, mathematics included,
+and typed it out above the handwriting.
+
+00:00:25.469 --> 00:00:30.485
+It suggests which rubric items the answer
+earns, outlined here: both of them.
+
+00:00:31.685 --> 00:00:35.391
+When the AI is not sure, it
+outlines nothing, and says why.
+
+00:00:35.391 --> 00:00:40.415
+This student wrote the formula with a
+minus sign, and still got the right value.
+
+00:00:40.415 --> 00:00:42.048
+Is that worth full credit?
+
+00:00:42.048 --> 00:00:44.058
+That is a judgment for a person.
+
+00:00:45.258 --> 00:00:51.161
+The grader accepts a suggestion with one
+click, or chooses the items. The AI suggests;
+
+00:00:51.161 --> 00:00:53.152
+a person decides every score.
+
+00:00:54.352 --> 00:00:56.959
+And the AI is never told who wrote it.
+
+00:00:56.959 --> 00:00:59.292
+A graded exam is a student record.
+
+00:00:59.292 --> 00:01:04.232
+Sending scanned exams to an AI service
+sends student records off campus.
+
+00:01:04.232 --> 00:01:09.446
+GradeLoop sends only cut-out answers,
+with nothing that says whose they are.
+
+00:01:09.446 --> 00:01:12.122
+Student privacy is protected by design.
+
+00:01:13.322 --> 00:01:15.431
+Every booklet has a front page.
+
+00:01:15.431 --> 00:01:20.737
+The student fills in their ID as bubbles,
+and GradeLoop reads them on your own
+
+00:01:20.737 --> 00:01:22.642
+computer, with no AI at all.
+
+00:01:22.642 --> 00:01:28.832
+The online AI only ever gets one cut-out answer
+at a time, with no name or number attached.
+
+00:01:30.032 --> 00:01:34.574
+And if a student writes their name,
+or a student number, inside an answer?
+
+00:01:34.574 --> 00:01:39.607
+Before anything is sent, a small AI on
+your own computer checks every answer for a
+
+00:01:39.607 --> 00:01:43.658
+name, an ID number or an email,
+and holds back any that shows one;
+
+00:01:43.658 --> 00:01:46.297
+that answer is graded
+from the handwriting.
+
+00:01:46.297 --> 00:01:49.182
+You may also look through
+the answers yourself.
+
+00:01:49.182 --> 00:01:54.276
+If one is missed, every reading is checked
+on your computer when it comes back, for
+
+00:01:54.276 --> 00:01:59.248
+a name, an ID number or an email and, if
+you add it, against your class list, and
+
+00:01:59.248 --> 00:02:00.475
+that answer is held.
+
+00:02:00.475 --> 00:02:05.140
+From then on, nothing about it goes to
+the online AI until a person decides.
+
+00:02:06.340 --> 00:02:11.009
+It starts from the exam you already
+have, even a problem written by hand and
+
+00:02:11.009 --> 00:02:12.606
+photographed with a phone.
+
+00:02:12.606 --> 00:02:18.073
+A chat assistant types up the exam, and
+GradeLoop lays it out as one booklet per student.
+
+00:02:19.274 --> 00:02:22.942
+After the exam, the booklets
+go through a document scanner.
+
+00:02:22.942 --> 00:02:27.978
+Then GradeLoop's Sort and match step puts
+every scanned page back in its booklet,
+
+00:02:27.978 --> 00:02:32.890
+and reads each student's ID from the
+bubbles, on your own computer, with no AI.
+
+00:02:32.890 --> 00:02:38.051
+From there on, your graders see the answers
+by exam number only, and the AI sees no
+
+00:02:38.051 --> 00:02:38.921
+number at all.
+
+00:02:40.122 --> 00:02:41.343
+Here is a real run:
+
+00:02:41.343 --> 00:02:45.072
+two final exams in Fall 2026,
+about 300 handwritten exams.
+
+00:02:45.072 --> 00:02:46.679
+First, the work on paper:
+
+00:02:46.679 --> 00:02:51.821
+counting the booklets, cutting them, and
+feeding them through a document scanner
+
+00:02:51.821 --> 00:02:54.199
+took about three and a quarter hours.
+
+00:02:54.199 --> 00:02:58.056
+Any software that grades from
+scanned paper needs that step.
+
+00:02:58.056 --> 00:03:01.077
+Then GradeLoop's Sort
+and match step took over:
+
+00:03:01.077 --> 00:03:06.156
+it sorted every scanned page into its
+booklet, and matched every booklet to its
+
+00:03:06.156 --> 00:03:10.784
+student, in about twenty minutes,
+with three minutes of a person's time.
+
+00:03:10.784 --> 00:03:12.905
+The exams were ready for grading.
+
+00:03:14.105 --> 00:03:19.610
+The instructor sets the rubric for each question,
+and approves it before any grading starts.
+
+00:03:19.610 --> 00:03:23.620
+A chat assistant can help draft
+the worked solution and the rubric;
+
+00:03:23.620 --> 00:03:24.996
+the instructor decides.
+
+00:03:24.996 --> 00:03:27.150
+Then grade alone, or share the work:
+
+00:03:27.150 --> 00:03:32.835
+each grader takes their own questions, on their
+own computer, against the same approved rubric.
+
+00:03:34.036 --> 00:03:37.633
+Grading is on screen, one question
+at a time, by exam number.
+
+00:03:37.633 --> 00:03:42.410
+Every answer to the question is on one
+screen, grouped by what the AI made of it:
+
+00:03:42.410 --> 00:03:45.477
+perfect, right idea, no
+clue, and unsure at the end.
+
+00:03:45.477 --> 00:03:50.312
+You check similar answers together, and
+spend your time on the ones that need you.
+
+00:03:50.312 --> 00:03:55.266
+Accept the AI's suggestions one at a time,
+or all the answers it is sure of at once,
+
+00:03:55.266 --> 00:03:57.861
+after checking them
+against the handwriting.
+
+00:03:57.861 --> 00:03:59.571
+Either way, a person decides.
+
+00:04:00.772 --> 00:04:03.902
+At the end, Return puts
+names and grades together.
+
+00:04:03.902 --> 00:04:08.409
+It makes each student's graded PDF,
+and the file your gradebook imports.
+
+00:04:09.609 --> 00:04:13.065
+On every step's page, the Where
+am I button, at the top right,
+
+00:04:14.265 --> 00:04:17.763
+shows what is done, in green,
+and the next thing to do, in red.
+
+00:04:17.763 --> 00:04:19.428
+You always know where you are.
+
+00:04:20.628 --> 00:04:22.140
+So, why GradeLoop? One:
+
+00:04:22.140 --> 00:04:26.809
+from your draft to the printed exam,
+even from a handwritten page. Two:
+
+00:04:26.809 --> 00:04:30.557
+AI that reads handwriting,
+and suggests the grade. Three:
+
+00:04:30.557 --> 00:04:33.122
+student privacy is protected by design.
+
+00:04:33.122 --> 00:04:38.974
+When you grade in GradeLoop, the front page
+and the class list never leave your computer.
+
+00:04:38.974 --> 00:04:41.999
+You may choose to grade
+in Gradescope instead;
+
+00:04:41.999 --> 00:04:43.774
+that choice is yours. Four:
+
+00:04:43.774 --> 00:04:46.339
+a person decides every score. And five:
+
+00:04:46.339 --> 00:04:51.665
+it is open source, at no cost, and it runs
+in your browser, on your own computer,
+
+00:04:51.665 --> 00:04:54.033
+with nothing to host and no account.
+
+00:04:54.033 --> 00:04:56.334
+The AI is called with your own key.
+
+00:04:57.534 --> 00:05:02.509
+To try it, download GradeLoop from GitHub,
+and run the demo exam, from Sort and
+
+00:05:02.509 --> 00:05:04.083
+match to returned grades.

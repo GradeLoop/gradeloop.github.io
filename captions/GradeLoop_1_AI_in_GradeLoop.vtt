@@ -1,0 +1,375 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:01.482
+AI in GradeLoop.
+
+00:00:01.482 --> 00:00:04.119
+GradeLoop uses three kinds of AI model.
+
+00:00:04.119 --> 00:00:08.175
+Each has a different job, and
+each sees something different.
+
+00:00:08.175 --> 00:00:10.001
+This video names them once;
+
+00:00:10.001 --> 00:00:12.773
+the parts that follow use the same names.
+
+00:00:13.973 --> 00:00:15.249
+The three kinds are:
+
+00:00:15.249 --> 00:00:21.248
+the LLM chat assistant, the local model, and the
+frontier model, through an online AI service.
+
+00:00:22.448 --> 00:00:25.729
+The LLM chat assistant is
+the chat you already use:
+
+00:00:25.729 --> 00:00:31.263
+ChatGPT, Gemini, Copilot, Claude, or another,
+in its ordinary window, with no API key.
+
+00:00:31.263 --> 00:00:36.603
+In GradeLoop the chat assistant writes up
+your exam for Author, and suggests worked
+
+00:00:36.603 --> 00:00:40.206
+solutions and rubric items,
+which you check and approve.
+
+00:00:40.206 --> 00:00:44.066
+For those, be prepared to use
+two different chat assistants:
+
+00:00:44.066 --> 00:00:49.406
+one solves the question, and the other
+drafts the rubric items, working the problem
+
+00:00:49.406 --> 00:00:51.337
+again as an independent check.
+
+00:00:51.337 --> 00:00:54.554
+GradeLoop checks this when
+you approve the rubric.
+
+00:00:54.554 --> 00:00:59.572
+The chat assistant sees the exam only,
+never student work, and GradeLoop never
+
+00:00:59.572 --> 00:01:01.567
+connects to the chat assistant:
+
+00:01:01.567 --> 00:01:02.789
+you copy and paste.
+
+00:01:02.789 --> 00:01:06.264
+GradeLoop gives you the
+prompt for each of these jobs.
+
+00:01:06.264 --> 00:01:07.872
+Use the prompts as given:
+
+00:01:07.872 --> 00:01:13.019
+each prompt sets the exact format of the
+reply, which GradeLoop reads back, so a
+
+00:01:13.019 --> 00:01:16.494
+changed prompt can give a
+reply GradeLoop cannot read.
+
+00:01:16.494 --> 00:01:20.740
+From here on, the LLM chat assistant
+is simply the chat assistant.
+
+00:01:21.940 --> 00:01:27.607
+Here is a first look at Author, where step three
+asks for a new chat in your chat assistant:
+
+00:01:27.607 --> 00:01:30.503
+attach your exam, and
+paste GradeLoop's prompt.
+
+00:01:30.503 --> 00:01:32.905
+Part 2 covers this screen step by step.
+
+00:01:34.105 --> 00:01:39.071
+The local model runs on your own
+computer, with Ollama, a free program.
+
+00:01:39.071 --> 00:01:43.687
+In Fall 2026 we used the model
+qwen2.5vl:7b, a small vision model;
+
+00:01:43.687 --> 00:01:49.143
+what matters is that the model reads
+handwriting well enough to spot a name, a
+
+00:01:49.143 --> 00:01:50.751
+student ID or an email.
+
+00:01:50.751 --> 00:01:54.388
+Models change, and GradeLoop
+uses the one we tested.
+
+00:01:54.388 --> 00:01:57.955
+GradeLoop uses the local
+model for Check for names:
+
+00:01:57.955 --> 00:02:02.921
+the model looks at every cut-out
+answer before anything is sent online.
+
+00:02:02.921 --> 00:02:07.677
+The local model sees student work,
+which never leaves your computer.
+
+00:02:07.677 --> 00:02:13.273
+For the local model, the computer should
+ideally have an NVIDIA GPU card with at
+
+00:02:13.273 --> 00:02:14.811
+least 16 GB of memory;
+
+00:02:14.811 --> 00:02:16.140
+more is not needed.
+
+00:02:16.140 --> 00:02:22.015
+With the model we used in Fall 2026, the
+check took under a second an answer on such
+
+00:02:22.015 --> 00:02:27.191
+a card, and about 43 seconds an answer
+on the CPU alone, with no GPU card.
+
+00:02:27.191 --> 00:02:30.968
+These numbers will change
+with newer models and cards.
+
+00:02:32.168 --> 00:02:34.697
+Here is a first look at Check for names.
+
+00:02:34.697 --> 00:02:37.100
+Nothing on this page is sent anywhere.
+
+00:02:37.100 --> 00:02:39.250
+Part 4 covers this page in detail.
+
+00:02:40.450 --> 00:02:43.402
+The frontier model is
+a large model online.
+
+00:02:43.402 --> 00:02:48.825
+GradeLoop 1.0 works with Anthropic's
+Claude only, through an online AI service:
+
+00:02:48.825 --> 00:02:53.973
+the Anthropic API, or Amazon Bedrock
+in your institution's own AWS account.
+
+00:02:53.973 --> 00:02:55.895
+GradeLoop comes with no key:
+
+00:02:55.895 --> 00:02:57.611
+you use your own API key.
+
+00:02:57.611 --> 00:03:01.387
+Other frontier models can be
+expected to work well too.
+
+00:03:01.387 --> 00:03:07.908
+To use one today, the code needs a change, and
+GradeLoop is open source, so anyone may make it;
+
+00:03:07.908 --> 00:03:10.997
+an option to choose
+another model is planned.
+
+00:03:10.997 --> 00:03:13.537
+By this stage the record is cleansed:
+
+00:03:13.537 --> 00:03:19.097
+the frontier model sees one cut-out answer
+at a time, with no name, student ID or
+
+00:03:19.097 --> 00:03:21.980
+booklet number, already checked for names.
+
+00:03:23.180 --> 00:03:27.675
+The frontier model works in two stages,
+kept separate on purpose. First, Read:
+
+00:03:27.675 --> 00:03:32.284
+the model only transcribes each answer,
+exactly as written, errors kept, nothing
+
+00:03:32.284 --> 00:03:34.071
+corrected, completed or graded.
+
+00:03:34.071 --> 00:03:36.548
+Then, once you approve
+the rubric, Suggest:
+
+00:03:36.548 --> 00:03:41.331
+separate calls give the model the answer,
+its typed reading and the rubric, and ask
+
+00:03:41.331 --> 00:03:43.405
+which rubric items the answer meets;
+
+00:03:43.405 --> 00:03:47.496
+where the reading and the handwriting
+disagree, the handwriting counts.
+
+00:03:47.496 --> 00:03:52.106
+Keeping the two apart means the reading
+is never shaped by what the right answer
+
+00:03:52.106 --> 00:03:56.485
+should be, and a grader can check the
+reading against the handwriting before
+
+00:03:56.485 --> 00:03:57.753
+trusting a suggestion.
+
+00:03:57.753 --> 00:04:00.173
+Each answer is sent twice for suggestions.
+
+00:04:00.173 --> 00:04:03.515
+The model does not give exactly
+the same reply every time:
+
+00:04:03.515 --> 00:04:08.356
+on a clear answer the two replies agree,
+but on a borderline answer they can differ.
+
+00:04:08.356 --> 00:04:13.138
+That difference is the signal a person
+should look closely, so the answer is marked
+
+00:04:13.138 --> 00:04:14.694
+Unsure, with no suggestion.
+
+00:04:15.894 --> 00:04:21.104
+And a first look at the AI reader, where
+you choose the service and paste your key.
+
+00:04:21.104 --> 00:04:23.489
+Part 4 covers the AI reader in detail.
+
+00:04:24.689 --> 00:04:25.943
+Now around the loop.
+
+00:04:25.943 --> 00:04:29.580
+Some of this repeats what you
+have just heard, on purpose:
+
+00:04:29.580 --> 00:04:34.533
+knowing which kind of AI model works at
+which step is the key to GradeLoop, and
+
+00:04:34.533 --> 00:04:37.480
+makes every part that
+follows easier to follow.
+
+00:04:37.480 --> 00:04:42.684
+The chat assistant works at step 1, writing
+up the exam, and at step 5, with worked
+
+00:04:42.684 --> 00:04:44.377
+solutions and rubric items.
+
+00:04:44.377 --> 00:04:46.321
+The exam only, no student work.
+
+00:04:47.521 --> 00:04:52.598
+The local model works at step 3, Check for
+names, on your computer. Nothing is sent.
+
+00:04:53.798 --> 00:04:57.214
+The frontier model works
+at step 4, the AI reader:
+
+00:04:57.214 --> 00:04:58.922
+first Read, then Suggest.
+
+00:04:58.922 --> 00:05:04.934
+The suggestions appear beside each answer in
+step 5, where a person decides every score.
+
+00:05:06.134 --> 00:05:09.844
+Step 2, Sort and match, and
+step 6, Return, use no AI.
+
+00:05:09.844 --> 00:05:15.478
+These are the two steps that join names
+to answers, and both run on your computer.
+
+00:05:16.678 --> 00:05:20.089
+The colour of the line shows
+where names can be. Purple:
+
+00:05:20.089 --> 00:05:24.414
+names may be present, and that part
+of the loop stays on your computer.
+
+00:05:24.414 --> 00:05:27.277
+After Sort and match,
+the line turns pale blue:
+
+00:05:27.277 --> 00:05:30.323
+from there, answers travel
+by booklet number only.
+
+00:05:30.323 --> 00:05:36.049
+The frontier model works only on the pale blue
+part, so what goes online is a cleansed record.
+
+00:05:37.249 --> 00:05:41.243
+GradeLoop matches each kind of
+model to the data its job needs.
+
+00:05:41.243 --> 00:05:46.314
+Writing up the exam, solutions and rubrics
+involves no student data, so any chat
+
+00:05:46.314 --> 00:05:47.519
+assistant can help.
+
+00:05:47.519 --> 00:05:52.590
+Looking for names does involve student
+work, so the local model does that job on
+
+00:05:52.590 --> 00:05:54.809
+your computer, and nothing is sent.
+
+00:05:54.809 --> 00:05:59.880
+Reading and suggesting go online, so each
+answer goes only as a cleansed record:
+
+00:05:59.880 --> 00:06:05.585
+a cut-out, with no name, student ID or booklet
+number, and only after the check for names.
+
+00:06:05.585 --> 00:06:10.593
+Using different kinds of AI model and
+service, each matched to the data its job
+
+00:06:10.593 --> 00:06:13.129
+needs, is what makes GradeLoop feasible:
+
+00:06:13.129 --> 00:06:17.947
+AI helps where it can, yet no online
+AI service is told who wrote an answer.
+
+00:06:19.147 --> 00:06:23.634
+And one rule across all three:
+the AI suggests; a person decides.
+
+00:06:23.634 --> 00:06:30.261
+You approve the exam's content, every worked
+solution and rubric, and every score. Next, Part 2:
+
+00:06:30.261 --> 00:06:31.435
+Author and Print.

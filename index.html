@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GradeLoop videos</title>
+<meta name="description" content="GradeLoop: free, open-source software for grading paper exams on screen. Eight short videos, with captions.">
+<style>
+/* GradeLoop video page: one player, the eight videos listed beside it (below it on a phone).
+   Colours from the UC Davis Communications Guide: Aggie Blue and Aggie Gold. */
+:root{--blue:#022851;--gold:#ffbf00;--ink:#13181f;--muted:#4c5563;--line:#d9dee6;--bg:#ffffff;--pale:#f3f5f9;--sel:#fff6d6}
+@media (prefers-color-scheme:dark){:root{--ink:#e9edf3;--muted:#aab3c0;--line:#2c3644;--bg:#0d1420;--pale:#152033;--sel:#2b2a14}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit}
+.top{background:var(--blue);color:#fff;border-bottom:4px solid var(--gold)}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.top .wrap{padding-block:22px 20px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:flex-end;justify-content:space-between}
+h1{margin:0;font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.02em}
+.top p{margin:6px 0 0;max-width:62ch;color:#dbe4f0}
+.top .lead{margin-top:8px;font-size:clamp(19px,2.2vw,24px);line-height:1.3;font-weight:600;color:#fff}
+.steps .wrap{padding-block:8px 36px}
+.steps h2{margin:0 0 14px;font-size:22px}
+.steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.steps li{border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:6px;padding:12px 14px;background:var(--pale)}
+.steps b{display:block;margin-bottom:4px}
+.steps span{color:var(--muted);font-size:15px;line-height:1.45}
+@media (max-width:900px){.steps ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.steps ol{grid-template-columns:minmax(0,1fr)}}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-block;padding:9px 16px;border-radius:6px;font-weight:600;text-decoration:none;white-space:nowrap}
+.links .main{background:var(--gold);color:var(--blue)}
+.links .alt{border:1.5px solid #9fb3cf;color:#fff}
+.links a:focus-visible,.list button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+main .wrap{padding-block:24px 40px;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start}
+.player video{width:100%;aspect-ratio:16/9;background:#000;border-radius:8px;display:block}
+.now{margin-top:14px}
+.now h2{margin:0;font-size:24px;line-height:1.2}
+.now p{margin:6px 0 0;color:var(--muted);max-width:70ch}
+.cc{margin-top:10px;font-size:14px;color:var(--muted)}
+.list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.list li+li{border-top:1px solid var(--line)}
+.list button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:2px 10px;width:100%;padding:11px 14px;cursor:pointer}
+.list button:hover{background:var(--pale)}
+.list button[aria-current="true"]{background:var(--sel);box-shadow:inset 4px 0 0 var(--gold)}
+.n{font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.t{font-weight:600;line-height:1.3}
+.len{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.d{grid-column:2/4;color:var(--muted);font-size:14px;line-height:1.4}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .wrap{padding-block:18px 26px}
+@media (max-width:900px){main .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div>
+    <h1>GradeLoop</h1>
+    <p class="lead">Paper exams, with AI help at every step: from your draft to your gradebook.</p>
+    <p>Built to respect student privacy: names and IDs stay on your computer, and the online AI service gets only cut-out answers, with no name, ID or booklet number, screened first on your computer for names written inside. Free and open source, from the University of California, developed at UC Davis.</p>
+  </div>
+  <nav class="links" aria-label="GradeLoop">
+    <a class="main" href="https://github.com/GradeLoop/GradeLoop">Get GradeLoop</a>
+    <a class="alt" href="https://github.com/GradeLoop/GradeLoop/blob/main/INSTALL.md">How to install</a>
+  </nav>
+</div></header>
+
+<main><div class="wrap">
+  <section class="player" aria-label="Video player">
+    <video id="v" controls preload="metadata" playsinline></video>
+    <div class="now"><h2 id="nowT"></h2><p id="nowD"></p>
+      <p class="cc">Captions: press <b>CC</b> in the player, or the three dots, then Captions.</p></div>
+  </section>
+  <section aria-label="The videos">
+    <ol class="list" id="list"></ol>
+  </section>
+</div></main>
+
+<section class="steps" aria-label="What GradeLoop does"><div class="wrap">
+  <h2>Help at every step</h2>
+  <ol>
+    <li><b>1. Typesets your exam</b><span>From a Word file, a PDF, or a handwritten page photographed with a phone. A chat assistant types it up, and GradeLoop lays out one numbered booklet per student.</span></li>
+    <li><b>2. Sorts the scans</b><span>Every page back in its booklet, every booklet matched to its student: about 20 minutes for 300 booklets.</span></li>
+    <li><b>3. Checks for names</b><span>An AI on your own computer screens every answer for a name, ID or email written inside it, before anything is sent.</span></li>
+    <li><b>4. Reads the handwriting</b><span>An online AI types out each answer, mathematics included, and suggests the rubric items it earns. It gets one cut-out answer at a time, with no name, ID or booklet number.</span></li>
+    <li><b>5. Helps you grade</b><span>Rubrics drafted with a chat assistant, answers grouped by what the AI made of them, several graders at once, by booklet number only. A person decides every score.</span></li>
+    <li><b>6. Returns the work</b><span>One graded PDF per student, and the grades file for your gradebook.</span></li>
+  </ol>
+</div></section>
+
+<footer><div class="wrap">Developed at UC Davis, Department of Electrical and Computer Engineering · Copyright © 2026 The Regents of the University of California, Davis campus · MIT License. Narration by an AI voice; the videos were made with the help of AI.</div></footer>
+
+<script>
+{
+const V = [
+  ["overview", "GradeLoop_0_Overview", "What GradeLoop is", "5:07", "The whole loop in five minutes: how GradeLoop helps at every step, from your draft to your gradebook, while respecting student privacy."],
+  ["ai", "GradeLoop_1_AI_in_GradeLoop", "AI in GradeLoop", "6:34", "The three kinds of AI model GradeLoop uses, what each one is given, and why."],
+  ["author-and-print", "GradeLoop_2_Author_and_Print", "Author and Print", "6:30", "From a handwritten problem to printed, numbered booklets."],
+  ["sort-and-match", "GradeLoop_3_Sort_and_match", "Sort and match", "3:20", "Every scanned page back in its booklet, and each booklet matched to its student."],
+  ["check-for-names-and-ai-reader", "GradeLoop_4_Check_for_names_and_AI_reader", "Check for names, and the AI reader", "3:06", "Names written inside answers caught on your computer, then the AI reader."],
+  ["rubrics-and-grading", "GradeLoop_5_Rubrics_and_grading", "Rubrics and grading", "4:35", "A rubric drafted with a chat assistant, grading on screen, and a second grader."],
+  ["return", "GradeLoop_6_Return", "Return", "2:11", "One graded PDF per student, and the grades for your gradebook."],
+  ["try-it-yourself", "GradeLoop_7_Try_it_yourself", "Try it yourself", "4:42", "The demo exam that comes with GradeLoop, from start to finish, to repeat on your own computer."]
+];
+const v = document.getElementById("v"), list = document.getElementById("list");
+list.innerHTML = V.map(([id, , t, len, d], i) =>
+  `<li><button data-i="${i}" id="b-${id}"><span class="n">${i}</span><span class="t">${t}</span><span class="len">${len}</span><span class="d">${d}</span></button></li>`).join("");
+function show(i, play) {
+  const [id, f, t, , d] = V[i];
+  v.innerHTML = "";
+  v.poster = "posters/" + f + ".jpg"; v.src = "videos/" + f + ".mp4";
+  const tr = document.createElement("track");
+  tr.kind = "captions"; tr.label = "English"; tr.srclang = "en"; tr.src = "captions/" + f + ".vtt";
+  v.appendChild(tr);
+  document.getElementById("nowT").textContent = (i ? i + ". " : "") + t;
+  document.getElementById("nowD").textContent = d;
+  list.querySelectorAll("button").forEach(b => b.setAttribute("aria-current", String(+b.dataset.i === i)));
+  if (location.hash.slice(1) !== id) history.replaceState(null, "", i ? "#" + id : location.pathname);
+  if (play) v.play().catch(() => {});
+}
+list.addEventListener("click", e => { const b = e.target.closest("button"); if (b) { show(+b.dataset.i, true); if (innerWidth <= 900) v.scrollIntoView({ behavior: "smooth", block: "start" }); } });
+v.addEventListener("ended", () => { const i = +list.querySelector('[aria-current="true"]').dataset.i; if (i < V.length - 1) show(i + 1, false); });
+const fromHash = () => { const k = V.findIndex(x => x[0] === location.hash.slice(1)); return k < 0 ? 0 : k; };
+addEventListener("hashchange", () => show(fromHash(), false));
+show(fromHash(), false);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:00.890
+Part 4:
+
+00:00:00.890 --> 00:00:03.341
+Check for names, and the AI reader.
+
+00:00:03.341 --> 00:00:05.161
+The AI reader is optional.
+
+00:00:05.161 --> 00:00:09.082
+When the AI reader is used,
+Check for names comes first.
+
+00:00:10.282 --> 00:00:12.951
+Two kinds of AI model appear in this part.
+
+00:00:12.951 --> 00:00:18.289
+The local model runs on your own computer,
+and sees student work, which never leaves
+
+00:00:18.289 --> 00:00:19.179
+that computer.
+
+00:00:19.179 --> 00:00:24.390
+The frontier model is online, reached by
+API calls with your own key, and sees one
+
+00:00:24.390 --> 00:00:28.266
+cut-out answer at a time, with
+no name and no booklet number.
+
+00:00:29.466 --> 00:00:33.264
+Step 3 is Check for names, with
+the local model, on your computer.
+
+00:00:34.464 --> 00:00:39.231
+Students sometimes write a name, a
+student ID or an email inside an answer.
+
+00:00:39.231 --> 00:00:44.569
+Check for names runs a small model on your
+computer, with Ollama, and looks at every
+
+00:00:44.569 --> 00:00:45.523
+cut-out answer.
+
+00:00:45.523 --> 00:00:48.065
+The switch is on unless you turn it off;
+
+00:00:48.065 --> 00:00:52.768
+every change to the switch is recorded
+in the exam folder, and in the log.
+
+00:00:53.968 --> 00:00:56.494
+Press Check every answer on this computer.
+
+00:00:56.494 --> 00:00:57.997
+Nothing is sent anywhere.
+
+00:00:57.997 --> 00:01:00.282
+The first answer also loads the model.
+
+00:01:01.482 --> 00:01:06.461
+On this laptop, without a graphics
+card, each answer took about 40 seconds:
+
+00:01:06.461 --> 00:01:10.842
+the 50 answers of the demo took
+39 minutes, shown here speeded up.
+
+00:01:10.842 --> 00:01:16.352
+With an NVIDIA graphics card of 16 GB or
+more, the same check takes about a minute.
+
+00:01:17.552 --> 00:01:20.348
+Every answer is checked,
+and none is held back.
+
+00:01:20.348 --> 00:01:24.037
+The banner at the top changes
+to say that no names were found.
+
+00:01:25.237 --> 00:01:28.525
+Here one demo answer holds
+an invented name and ID.
+
+00:01:28.525 --> 00:01:31.232
+Press Check every answer on this computer.
+
+00:01:32.432 --> 00:01:35.866
+A minute later, one answer is
+held back, and nothing was sent.
+
+00:01:37.066 --> 00:01:38.395
+The reason is listed:
+
+00:01:38.395 --> 00:01:41.306
+a name, and a number
+shaped like a student ID.
+
+00:01:41.306 --> 00:01:44.533
+This answer does hold a
+name, so press Keep it out.
+
+00:01:45.733 --> 00:01:48.357
+The AI reader never
+sends a kept-out answer;
+
+00:01:48.357 --> 00:01:50.384
+it is graded from the handwriting.
+
+00:01:51.584 --> 00:01:55.210
+Step 4 is the AI reader, with
+a frontier model, online.
+
+00:01:56.410 --> 00:01:57.684
+Open the AI reader.
+
+00:01:57.684 --> 00:02:02.040
+The box at the top shows how many
+answers were checked for names.
+
+00:02:02.040 --> 00:02:07.269
+Choose the online AI service, paste your
+own API key, and test the connection.
+
+00:02:07.269 --> 00:02:09.145
+GradeLoop comes with no key;
+
+00:02:09.145 --> 00:02:15.312
+the key is held in this page's memory only, and
+is gone when the page is closed or reloaded.
+
+00:02:16.512 --> 00:02:18.625
+Tick the questions, and press Read.
+
+00:02:18.625 --> 00:02:23.517
+Before anything is sent, the page shows
+how many calls will be made, exactly what
+
+00:02:23.517 --> 00:02:26.053
+each call carries, and the prompt in full.
+
+00:02:26.053 --> 00:02:28.830
+Looking through the
+answers first is optional.
+
+00:02:28.830 --> 00:02:31.125
+Tick the confirmation, and press Send.
+
+00:02:32.325 --> 00:02:36.981
+Each cut-out answer goes out with the
+question it answers, and nothing else.
+
+00:02:36.981 --> 00:02:42.126
+Here the 50 answers were read in about 20
+seconds, and every call is listed in a log
+
+00:02:42.126 --> 00:02:43.290
+in the exam folder.
+
+00:02:44.490 --> 00:02:46.292
+Every question is now read.
+
+00:02:46.292 --> 00:02:51.898
+After reading, the page also checks every
+typed reading on your computer for a name,
+
+00:02:51.898 --> 00:02:53.099
+an ID or an email.
+
+00:02:53.099 --> 00:02:55.569
+The Next column says what comes next:
+
+00:02:55.569 --> 00:02:56.970
+the rubric, in Grade.
+
+00:02:58.170 --> 00:02:59.053
+Next, Part 5:
+
+00:02:59.053 --> 00:03:03.333
+Rubrics and grading, where the
+AI reader's suggestions come in.

@@ -1,0 +1,270 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:01.436
+Try it yourself:
+
+00:00:01.436 --> 00:00:06.096
+one exam, start to finish, with the
+demo exam that comes with GradeLoop.
+
+00:00:07.296 --> 00:00:12.918
+You need GradeLoop, a copy of the demo exam
+folder, and two different chat assistants.
+
+00:00:12.918 --> 00:00:14.618
+No API key, and no Ollama:
+
+00:00:14.618 --> 00:00:20.501
+this practice skips Check for names and the
+AI reader, so you grade every answer yourself.
+
+00:00:21.701 --> 00:00:25.529
+Open GradeLoop, and choose your
+copy of the demo exam folder.
+
+00:00:25.529 --> 00:00:30.611
+It already holds the printed exam, the
+scans and the class list, so Home says the
+
+00:00:30.611 --> 00:00:32.368
+next step is Sort and match.
+
+00:00:33.568 --> 00:00:38.832
+In Sort and match, make the class list
+from the Canvas export, and press Start.
+
+00:00:38.832 --> 00:00:41.231
+Then settle the calls, as in Part 3:
+
+00:00:41.231 --> 00:00:45.962
+void the two unused booklets, and
+name booklet 009 from its front page.
+
+00:00:47.162 --> 00:00:48.913
+Sort and match is done:
+
+00:00:48.913 --> 00:00:50.512
+25 seconds, 6 clicks.
+
+00:00:51.711 --> 00:00:54.549
+Choose In GradeLoop, and
+make the grading folder.
+
+00:00:55.749 --> 00:01:01.579
+In this practice no answer goes to an online
+AI service, so switch Check for names off.
+
+00:01:01.579 --> 00:01:04.528
+GradeLoop records the
+choice, with the time.
+
+00:01:04.528 --> 00:01:08.080
+For a real exam that uses
+the AI reader, leave it on.
+
+00:01:09.280 --> 00:01:13.312
+In Grade, write the rubric of each
+question, starting with Question 1.
+
+00:01:14.512 --> 00:01:16.450
+Name the chat assistant first:
+
+00:01:16.450 --> 00:01:21.232
+the box stays red, and the prompt
+cannot be copied, until a name is typed.
+
+00:01:22.432 --> 00:01:25.559
+Paste the solve prompt
+into a new chat, and send.
+
+00:01:25.559 --> 00:01:29.324
+Here the chat is ChatGPT, though
+the name typed was Gemini:
+
+00:01:29.324 --> 00:01:34.556
+type the name of the chat you actually
+use, because GradeLoop relies on it to keep
+
+00:01:34.556 --> 00:01:36.917
+the solving and drafting chats apart.
+
+00:01:38.117 --> 00:01:43.152
+Paste the whole reply back, press Use this
+solution, and tick that you checked the solution.
+
+00:01:44.352 --> 00:01:47.753
+For the rubric items, name a
+different chat: here Claude.
+
+00:01:47.753 --> 00:01:49.066
+Copy the draft prompt.
+
+00:01:50.266 --> 00:01:55.813
+Claude solves the question again on its own,
+and drafts the items only if its result matches.
+
+00:01:57.013 --> 00:01:59.786
+Paste Claude's reply,
+and press Use this draft.
+
+00:02:00.986 --> 00:02:05.129
+Read every item, change any you
+would grade differently, and approve.
+
+00:02:05.129 --> 00:02:06.810
+Question 1's rubric is done.
+
+00:02:08.010 --> 00:02:11.163
+For the other four questions,
+one round does them all:
+
+00:02:11.163 --> 00:02:14.666
+name the chat, and copy the
+solve prompt for four questions.
+
+00:02:15.866 --> 00:02:17.893
+Paste it into a new chat, and send.
+
+00:02:19.093 --> 00:02:20.351
+Three are filled in.
+
+00:02:20.351 --> 00:02:21.482
+Question 3 is not:
+
+00:02:21.482 --> 00:02:26.261
+its figure did not reach the chat, and
+the chat said so instead of guessing.
+
+00:02:27.461 --> 00:02:31.621
+So copy the prompt for Question 3
+alone, and then Question 3's image.
+
+00:02:32.821 --> 00:02:37.514
+Paste both into the same message, check
+that the picture is there, and send.
+
+00:02:37.514 --> 00:02:39.861
+With the figure, Question 3 is solved.
+
+00:02:41.061 --> 00:02:44.090
+Paste the reply back, and
+tick each solution as checked.
+
+00:02:45.290 --> 00:02:48.635
+A question can also be
+done in its own rubric.
+
+00:02:48.635 --> 00:02:50.089
+Here, Question 2(a):
+
+00:02:50.089 --> 00:02:54.016
+ChatGPT solved it, so its
+items are drafted in Gemini.
+
+00:02:55.216 --> 00:02:58.416
+Gemini works the question
+again, and drafts the items.
+
+00:02:59.616 --> 00:03:02.282
+Paste the draft back,
+and press Use this draft.
+
+00:03:03.482 --> 00:03:05.189
+Approve Question 2(a).
+
+00:03:06.389 --> 00:03:09.690
+The three left are drafted
+in one round, in Claude.
+
+00:03:09.690 --> 00:03:15.710
+In this recording two chats did the solving,
+Gemini and ChatGPT, because of the slip earlier.
+
+00:03:15.710 --> 00:03:21.018
+GradeLoop now asks for one chat to solve
+every question of an exam, and another to
+
+00:03:21.018 --> 00:03:23.866
+draft every rubric, and
+would stop you here.
+
+00:03:23.866 --> 00:03:25.290
+Copy the draft prompt.
+
+00:03:26.490 --> 00:03:30.117
+In Claude, paste the prompt with
+Question 3's image, and send.
+
+00:03:31.317 --> 00:03:33.941
+Paste the reply, and
+press Use these drafts.
+
+00:03:35.141 --> 00:03:38.207
+Question 3 took one more
+round, with its image.
+
+00:03:38.207 --> 00:03:40.816
+Then, in stage C, approve each question.
+
+00:03:42.016 --> 00:03:44.725
+Every rubric is approved,
+and grading opens.
+
+00:03:45.925 --> 00:03:47.701
+Check out Question 1.
+
+00:03:47.701 --> 00:03:52.607
+With no AI reader, each answer
+shows only the handwriting:
+
+00:03:52.607 --> 00:03:55.652
+no typed reading, and no suggestion.
+
+00:03:55.652 --> 00:03:57.767
+Grade with the item keys.
+
+00:03:57.767 --> 00:03:59.881
+Answer 001 meets no item;
+
+00:03:59.881 --> 00:04:02.757
+002 and 003 meet four of the five.
+
+00:04:03.957 --> 00:04:06.010
+The rest are graded the same way.
+
+00:04:06.010 --> 00:04:08.437
+Totals so far shows every exam's score.
+
+00:04:09.637 --> 00:04:11.621
+In Return, press Make the returns.
+
+00:04:12.821 --> 00:04:16.512
+Make the file for your learning
+system, from the same Canvas export.
+
+00:04:17.712 --> 00:04:22.896
+Each student gets their exam back, with a cover
+showing the total and every question's score.
+
+00:04:24.096 --> 00:04:25.338
+Tick Done: Where am I?
+
+00:04:25.338 --> 00:04:26.805
+shows every step finished.
+
+00:04:28.005 --> 00:04:29.853
+And Home shows the exam finished.
+
+00:04:29.853 --> 00:04:31.141
+That is the whole loop.
+
+00:04:32.341 --> 00:04:32.987
+Your turn:
+
+00:04:32.987 --> 00:04:36.540
+copy the demo exam folder,
+and take it around the loop.
+
+00:04:36.540 --> 00:04:39.317
+Parts 2 to 6 show each
+step in more detail.

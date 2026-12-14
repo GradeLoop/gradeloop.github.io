@@ -1,0 +1,199 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:01.861
+Part 3: Sort and match.
+
+00:00:01.861 --> 00:00:07.069
+After the exam, GradeLoop puts every scanned
+page back in its booklet, and matches
+
+00:00:07.069 --> 00:00:08.847
+each booklet to its student.
+
+00:00:10.048 --> 00:00:14.015
+Sort and match is the second
+step of the loop, and uses no AI.
+
+00:00:14.015 --> 00:00:17.343
+From here on, names are
+kept apart from the answers.
+
+00:00:18.543 --> 00:00:19.753
+Before you start:
+
+00:00:19.753 --> 00:00:25.306
+cut the staple strip off every booklet,
+and scan the booklets with a sheet-fed
+
+00:00:25.306 --> 00:00:29.221
+scanner, both sides in one
+pass, at 300 dpi, greyscale.
+
+00:00:29.221 --> 00:00:32.353
+SCANNING.md says how,
+and how long to allow.
+
+00:00:32.353 --> 00:00:38.262
+Put the scanner's PDFs in the exam folder's
+scans folder, and the class list in its
+
+00:00:38.262 --> 00:00:39.472
+classlist folder.
+
+00:00:40.672 --> 00:00:41.952
+Open Sort and match.
+
+00:00:41.952 --> 00:00:43.360
+This page holds names:
+
+00:00:43.360 --> 00:00:46.752
+the scans with their front
+pages, and the class list.
+
+00:00:46.752 --> 00:00:49.056
+The checklist shows the three parts:
+
+00:00:49.056 --> 00:00:51.616
+the exam, the class list, and the scans.
+
+00:00:52.815 --> 00:00:56.390
+Here the class list is still the
+gradebook export from Canvas.
+
+00:00:56.390 --> 00:00:59.792
+Choose your learning system,
+and press Make the class list.
+
+00:00:59.792 --> 00:01:05.040
+GradeLoop makes the class list from the export,
+in the page, and the export stays as it is.
+
+00:01:06.240 --> 00:01:08.180
+Three green ticks. Press Start.
+
+00:01:08.180 --> 00:01:13.186
+GradeLoop reads every scanned page, puts
+the pages back in their booklets by the
+
+00:01:13.186 --> 00:01:18.192
+code on each page, and reads each student
+ID from the bubbles on the front page.
+
+00:01:18.192 --> 00:01:20.320
+All of this runs on your computer.
+
+00:01:21.520 --> 00:01:26.786
+Anything GradeLoop cannot settle, GradeLoop
+shows you, and nothing is guessed.
+
+00:01:26.786 --> 00:01:32.389
+Here, one page is not in the scan, two
+booklets were never used, and on booklet 009
+
+00:01:32.389 --> 00:01:37.114
+the bubbled number is one digit away
+from a student on the class list.
+
+00:01:37.114 --> 00:01:39.072
+Void the two unused booklets.
+
+00:01:39.072 --> 00:01:42.042
+Booklet 009 is kept
+here, to be named later.
+
+00:01:43.242 --> 00:01:46.892
+Before anything is written, the
+page lists your calls for review.
+
+00:01:46.892 --> 00:01:49.194
+Then press Confirm these calls and write.
+
+00:01:50.394 --> 00:01:51.866
+Sort and match is done.
+
+00:01:51.866 --> 00:01:55.002
+The red box names the one
+exam still to be named.
+
+00:01:55.002 --> 00:01:56.922
+The tiles show the time taken:
+
+00:01:56.922 --> 00:01:59.290
+about a minute from Start to written.
+
+00:02:00.490 --> 00:02:03.035
+A kept exam is named on the Match page.
+
+00:02:03.035 --> 00:02:05.841
+Read the name and number
+on the front page;
+
+00:02:05.841 --> 00:02:09.300
+the students closest on the
+class list are suggested.
+
+00:02:09.300 --> 00:02:11.715
+Pick the student, check, and confirm.
+
+00:02:11.715 --> 00:02:15.957
+Until an exam is named, the exam
+can be graded, but not returned.
+
+00:02:17.157 --> 00:02:19.370
+Or name the booklet during your calls:
+
+00:02:19.370 --> 00:02:24.496
+press Show front page and suggestions, pick
+the student, and press Confirm this student.
+
+00:02:25.696 --> 00:02:28.913
+Then choose where the exam
+is graded. In GradeLoop:
+
+00:02:28.913 --> 00:02:30.806
+press Make the grading folder.
+
+00:02:30.806 --> 00:02:36.041
+The grading folder holds the answers by
+booklet number only, with no names, and the
+
+00:02:36.041 --> 00:02:37.429
+next steps are listed.
+
+00:02:38.629 --> 00:02:39.746
+Or in Gradescope:
+
+00:02:39.746 --> 00:02:44.018
+press Change, then In Gradescope,
+then Make the Gradescope files.
+
+00:02:44.018 --> 00:02:49.407
+GradeLoop makes one PDF per student, each
+with a printed cover naming the student,
+
+00:02:49.407 --> 00:02:50.853
+and checks every file.
+
+00:02:52.053 --> 00:02:56.734
+The report ends with ALL CHECKS PASSED,
+and says what you do next in Gradescope:
+
+00:02:56.734 --> 00:03:02.293
+create the assignment from the template GradeLoop
+wrote, upload the files, and check the count.
+
+00:03:03.493 --> 00:03:08.691
+Grading in Gradescope, in the help, lists the
+checks to make before and after uploading.
+
+00:03:08.691 --> 00:03:10.640
+The Gradescope files carry names:
+
+00:03:10.640 --> 00:03:12.944
+delete them once the upload is checked.
+
+00:03:14.144 --> 00:03:15.045
+Next, Part 4:
+
+00:03:15.045 --> 00:03:17.472
+Check for names, and the AI reader.

@@ -1,0 +1,288 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:00.867
+Part 5:
+
+00:00:00.867 --> 00:00:02.201
+Rubrics and grading.
+
+00:00:02.201 --> 00:00:06.138
+You approve every rubric, and
+a person decides every score.
+
+00:00:07.338 --> 00:00:09.488
+Open the rubric of Question 1.
+
+00:00:09.488 --> 00:00:11.495
+Stage 1 is the final answer.
+
+00:00:11.495 --> 00:00:13.645
+Name the chat assistant first:
+
+00:00:13.645 --> 00:00:19.952
+the box stays red, and the prompt cannot be
+copied, until a name is typed. Here, Gemini.
+
+00:00:19.952 --> 00:00:21.887
+Then copy the solve prompt.
+
+00:00:23.087 --> 00:00:26.159
+In a new Gemini chat,
+paste the prompt and send.
+
+00:00:26.159 --> 00:00:30.000
+Gemini solves the question, and
+replies in GradeLoop's form:
+
+00:00:30.000 --> 00:00:32.752
+the worked solution,
+then the final answer.
+
+00:00:33.952 --> 00:00:37.988
+Copy the whole reply, paste it
+back, and press Use this solution.
+
+00:00:37.988 --> 00:00:43.142
+The final answer and the worked solution
+are filled in, marked as solved by Gemini,
+
+00:00:43.142 --> 00:00:44.384
+and not yet checked.
+
+00:00:45.583 --> 00:00:48.581
+Read the solution, and
+tick that you checked it.
+
+00:00:48.581 --> 00:00:50.704
+Next is stage 4, the rubric items.
+
+00:00:51.904 --> 00:00:57.601
+The items are drafted in a different chat assistant,
+so that the two check each other. Name it:
+
+00:00:57.601 --> 00:00:58.380
+here, Claude.
+
+00:00:58.380 --> 00:01:01.738
+The box turns green, and the
+draft prompt can be copied.
+
+00:01:02.938 --> 00:01:06.288
+Open Claude, in a new chat,
+paste the draft prompt, and send.
+
+00:01:07.488 --> 00:01:10.238
+Claude first solves the
+question on its own;
+
+00:01:10.238 --> 00:01:14.613
+only when its result matches the
+final answer does it draft the items.
+
+00:01:15.813 --> 00:01:19.119
+Copy Claude's whole reply,
+and paste it into GradeLoop.
+
+00:01:20.320 --> 00:01:23.199
+Paste Claude's reply,
+and press Use this draft.
+
+00:01:23.199 --> 00:01:26.506
+Five items, adding up to the
+question's twenty points.
+
+00:01:27.706 --> 00:01:31.363
+Read every item, and change any
+that you would grade differently:
+
+00:01:31.363 --> 00:01:33.445
+the rubric is yours. Then approve it.
+
+00:01:34.645 --> 00:01:37.808
+For the other four questions,
+one round does them all.
+
+00:01:37.808 --> 00:01:41.322
+Name the chat, and copy the
+solve prompt for four questions.
+
+00:01:42.522 --> 00:01:43.849
+Three are filled in.
+
+00:01:43.849 --> 00:01:45.043
+Question 3 is not:
+
+00:01:45.043 --> 00:01:50.416
+it has a figure, the figure was not sent,
+and Gemini said so instead of guessing.
+
+00:01:51.616 --> 00:01:52.781
+So, for Question 3:
+
+00:01:52.781 --> 00:01:57.933
+paste the prompt, then Question 3's image,
+into the same message, and check that the
+
+00:01:57.933 --> 00:01:59.957
+picture is there before you send.
+
+00:02:01.157 --> 00:02:03.360
+With the figure, Question 3 is solved.
+
+00:02:03.360 --> 00:02:05.274
+Check each solution, and tick it.
+
+00:02:06.474 --> 00:02:11.210
+Stage B drafts the items of all four
+questions, in Claude, the other chat.
+
+00:02:11.210 --> 00:02:15.050
+Copy the draft prompt, and paste
+Question 3's image with it.
+
+00:02:16.250 --> 00:02:19.067
+In a new Claude chat,
+paste the draft prompt.
+
+00:02:19.067 --> 00:02:24.890
+Then go back to GradeLoop, copy Question 3's
+image, paste it into the same message, and send.
+
+00:02:26.090 --> 00:02:31.129
+Claude works each question again, and drafts
+the items only where its result matches
+
+00:02:31.129 --> 00:02:32.149
+the final answer.
+
+00:02:33.349 --> 00:02:33.838
+Stage C:
+
+00:02:33.838 --> 00:02:37.381
+read each question's items,
+and approve each one yourself.
+
+00:02:38.581 --> 00:02:41.290
+Every rubric is approved,
+and grading opens.
+
+00:02:42.490 --> 00:02:45.754
+In the AI reader, the Next
+column now says Suggest.
+
+00:02:45.754 --> 00:02:49.018
+Tick the questions, and
+press Suggest rubric items.
+
+00:02:50.218 --> 00:02:51.736
+Before anything is sent:
+
+00:02:51.736 --> 00:02:54.962
+a hundred calls, because
+each answer is sent twice.
+
+00:02:54.962 --> 00:03:00.213
+Each call carries one cut-out answer with
+no label, its typed reading, the question
+
+00:03:00.213 --> 00:03:01.162
+and the rubric.
+
+00:03:01.162 --> 00:03:02.933
+The prompt is shown in full.
+
+00:03:04.133 --> 00:03:09.330
+Where the two calls disagree, the answer
+is marked Unsure, and gets no suggestion:
+
+00:03:09.330 --> 00:03:10.597
+a person decides it.
+
+00:03:11.797 --> 00:03:14.023
+Fifty answers in about two minutes.
+
+00:03:14.023 --> 00:03:15.423
+22 were marked Unsure.
+
+00:03:16.624 --> 00:03:19.868
+Back in Grade, every
+question shows ten suggested.
+
+00:03:19.868 --> 00:03:21.231
+Check out Question 1.
+
+00:03:22.432 --> 00:03:25.440
+The answers are grouped
+by the AI's suggestion.
+
+00:03:25.440 --> 00:03:27.871
+The outlined items are its suggestion;
+
+00:03:27.871 --> 00:03:30.111
+nothing counts until you accept it.
+
+00:03:31.311 --> 00:03:32.090
+Answer 004:
+
+00:03:32.090 --> 00:03:37.469
+the typed reading matches the handwriting,
+and the suggestion is full marks.
+
+00:03:37.469 --> 00:03:38.743
+Press A to accept:
+
+00:03:38.743 --> 00:03:41.786
+the items turn green,
+twenty out of twenty.
+
+00:03:42.986 --> 00:03:45.218
+The Unsure answers come next.
+
+00:03:45.218 --> 00:03:49.836
+Answer 001 used only the eight
+ohm resistor: no item is met.
+
+00:03:49.836 --> 00:03:52.607
+Press 6, nothing worth credit: zero.
+
+00:03:53.808 --> 00:03:56.209
+Answer 002 is a judgment call:
+
+00:03:56.209 --> 00:04:00.211
+one A and eight V, but no
+working for the voltage.
+
+00:04:00.211 --> 00:04:03.652
+Items 1, 2, 3 and 5
+are met; item 4 is not.
+
+00:04:03.652 --> 00:04:05.413
+Sixteen out of twenty.
+
+00:04:06.613 --> 00:04:10.243
+Beside each Unsure answer,
+the AI's reasons are shown:
+
+00:04:10.243 --> 00:04:14.613
+here, item 1 is only partly met,
+the kind of call a person makes.
+
+00:04:15.813 --> 00:04:17.939
+A comment for the student is optional:
+
+00:04:17.939 --> 00:04:19.337
+type it under the answer.
+
+00:04:19.337 --> 00:04:21.743
+It goes back to the
+student with the grade.
+
+00:04:22.943 --> 00:04:26.761
+Totals so far shows every
+exam's score as grading goes on.
+
+00:04:26.761 --> 00:04:29.130
+Every grade is saved as you make it.
+
+00:04:30.330 --> 00:04:32.207
+Next, Part 6: Return.
