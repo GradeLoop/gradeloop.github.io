@@ -38,7 +38,11 @@ main .wrap{padding-block:24px 40px;display:grid;grid-template-columns:minmax(0,1
 .now{margin-top:14px}
 .now h2{margin:0;font-size:24px;line-height:1.2}
 .now p{margin:6px 0 0;color:var(--muted);max-width:70ch}
-.cc{margin-top:10px;font-size:14px;color:var(--muted)}
+.cc{margin-top:12px;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.ccbtn{font:inherit;font-size:15px;font-weight:600;padding:7px 14px;border-radius:6px;cursor:pointer;border:1.5px solid var(--blue);background:var(--bg);color:var(--ink)}
+.ccbtn[aria-pressed="true"]{background:var(--blue);color:#fff}
+@media (prefers-color-scheme:dark){.ccbtn{border-color:#9fb3cf}.ccbtn[aria-pressed="true"]{background:#9fb3cf;color:#0d1420}}
+.ccbtn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .list li+li{border-top:1px solid var(--line)}
 .list button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:2px 10px;width:100%;padding:11px 14px;cursor:pointer}
@@ -70,7 +74,7 @@ footer .wrap{padding-block:18px 26px}
   <section class="player" aria-label="Video player">
     <video id="v" controls preload="metadata" playsinline></video>
     <div class="now"><h2 id="nowT"></h2><p id="nowD"></p>
-      <p class="cc">Captions: press <b>CC</b> in the player, or the three dots, then Captions.</p></div>
+      <p class="cc"><button type="button" class="ccbtn" id="ccBtn" aria-pressed="false">Captions: off</button><span>Press to turn the captions on or off.</span></p></div>
   </section>
   <section aria-label="The videos">
     <ol class="list" id="list"></ol>
@@ -103,7 +107,15 @@ const V = [
   ["return", "GradeLoop_6_Return", "Return", "2:11", "One graded PDF per student, and the grades for your gradebook."],
   ["try-it-yourself", "GradeLoop_7_Try_it_yourself", "Try it yourself", "4:42", "The demo exam that comes with GradeLoop, from start to finish, to repeat on your own computer."]
 ];
-const v = document.getElementById("v"), list = document.getElementById("list");
+const v = document.getElementById("v"), list = document.getElementById("list"), ccBtn = document.getElementById("ccBtn");
+let ccOn = false;
+function setCC(on) {
+  ccOn = on;
+  ccBtn.setAttribute("aria-pressed", String(on)); ccBtn.textContent = "Captions: " + (on ? "on" : "off");
+  for (const t of v.textTracks) t.mode = on ? "showing" : "hidden";
+}
+ccBtn.addEventListener("click", () => setCC(!ccOn));
+v.textTracks.addEventListener("change", () => { const t = v.textTracks[v.textTracks.length - 1]; if (t && (t.mode === "showing") !== ccOn) { ccOn = t.mode === "showing"; ccBtn.setAttribute("aria-pressed", String(ccOn)); ccBtn.textContent = "Captions: " + (ccOn ? "on" : "off"); } });
 list.innerHTML = V.map(([id, , t, len, d], i) =>
   `<li><button data-i="${i}" id="b-${id}"><span class="n">${i}</span><span class="t">${t}</span><span class="len">${len}</span><span class="d">${d}</span></button></li>`).join("");
 function show(i, play) {
@@ -111,8 +123,14 @@ function show(i, play) {
   v.innerHTML = "";
   v.poster = "posters/" + f + ".jpg"; v.src = "videos/" + f + ".mp4";
   const tr = document.createElement("track");
-  tr.kind = "captions"; tr.label = "English"; tr.srclang = "en"; tr.src = "captions/" + f + ".vtt";
+  tr.kind = "captions"; tr.label = "English"; tr.srclang = "en";
   v.appendChild(tr);
+  // The captions are fetched and handed to the player as text/vtt, so they work whatever type the web server gives .vtt files.
+  fetch("captions/" + f + ".vtt").then(r => r.text()).then(t => {
+    tr.src = URL.createObjectURL(new Blob([t], { type: "text/vtt" }));
+    tr.track.mode = ccOn ? "showing" : "hidden";
+  });
+  tr.track.mode = ccOn ? "showing" : "hidden";
   document.getElementById("nowT").textContent = (i ? i + ". " : "") + t;
   document.getElementById("nowD").textContent = d;
   list.querySelectorAll("button").forEach(b => b.setAttribute("aria-current", String(+b.dataset.i === i)));
