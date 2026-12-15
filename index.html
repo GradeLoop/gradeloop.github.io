@@ -29,6 +29,11 @@ h1{margin:0;font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.02e
 .steps li{border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:6px;padding:12px 14px;background:var(--pale)}
 .steps b{display:block;margin-bottom:4px}
 .steps span{color:var(--muted);font-size:15px;line-height:1.45}
+.never .wrap{padding-block:0 36px}
+.never h2{margin:0 0 10px;font-size:22px}
+.never ul{margin:0;padding-left:20px;max-width:900px}
+.never li{margin:0 0 8px;line-height:1.5}
+.never a{color:var(--blue)}
 @media (max-width:900px){.steps ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.steps ol{grid-template-columns:minmax(0,1fr)}}
 .links{display:flex;flex-wrap:wrap;gap:10px}
@@ -94,6 +99,17 @@ footer .wrap{padding-block:18px 26px}
     <li><b>5. Helps you grade</b><span>Rubrics drafted with a chat assistant, answers grouped by what the AI made of them, several graders at once, by booklet number only. A person decides every score.</span></li>
     <li><b>6. Returns the work</b><span>One graded PDF per student, and the grades file for your gradebook.</span></li>
   </ol>
+</div></section>
+
+<section class="never" aria-label="What GradeLoop never sends"><div class="wrap">
+  <h2>What GradeLoop never sends</h2>
+  <ul>
+    <li><b>The front page, and any page with a name, ID or signature, never goes to an AI service.</b> Only cut-out answers are sent, and only from the answer pages (<a href="https://github.com/GradeLoop/GradeLoop/blob/main/VERIFYING.md#the-claims">claims 6 and 13</a>).</li>
+    <li><b>Matching scans to students happens on your computer, with no AI service.</b> Sort and match reads the booklet number and the student ID bubbles itself; the page cannot connect anywhere else (<a href="https://github.com/GradeLoop/GradeLoop/blob/main/VERIFYING.md#the-claims">claim 1</a>).</li>
+    <li><b>Only cut-out answers are sent, one at a time, with no name, ID or booklet number</b> (<a href="https://github.com/GradeLoop/GradeLoop/blob/main/VERIFYING.md#the-claims">claim 6</a>).</li>
+    <li><b>Each answer is first checked on your computer for a name, student ID or email written inside,</b> and held back if one is found. The check is on unless you switch it off, and switching it off is recorded (<a href="https://github.com/GradeLoop/GradeLoop/blob/main/VERIFYING.md#the-claims">claim 7</a>).</li>
+    <li><b>GradeLoop itself keeps nothing online.</b> It has no server, no account and no cloud storage; student data stays in your exam folder (<a href="https://github.com/GradeLoop/GradeLoop/blob/main/VERIFYING.md#the-claims">claims 4 and 9</a>).</li>
+  </ul>
 </div></section>
 
 <footer><div class="wrap">Developed at UC Davis, Department of Electrical and Computer Engineering · Copyright © 2026 The Regents of the University of California, Davis campus · MIT License. Narration by an AI voice; the videos were made with the help of AI.</div></footer>
